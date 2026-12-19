@@ -1,0 +1,121 @@
+{
+  "_note": "Model stages. A stage is shown for gestational weeks [from, to] once 'file' is set (by scripts/prepare-model.mjs). Weeks with no stage use the procedural placeholder. Anchors are hotspot positions in the model's fitted frame (model scaled to fit a 1.9-unit box, centred at the origin). Models are auto-oriented (longest axis vertical, thinnest towards the camera); 'rotation' is an extra fine-tune in degrees [x, y, z]. Week mapping uses Carnegie-stage post-conception ages + 14 days and is approximate.",
+  "stages": [
+    {
+      "id": "cs12",
+      "label": "Carnegie stage 12 (~26–30 days after conception)",
+      "from": 5,
+      "to": 5,
+      "source": "Virtual Human Embryo / Carnegie Collection, via NIH 3D (3DPX-016955)",
+      "url": "https://3d.nih.gov/entries/16955",
+      "license": "CC BY 4.0",
+      "rotation": [0, 0, 0],
+      "anchors": {
+        "spine": [-0.293, 0.347, 0.181]
+      },
+      "file": "cs12.glb",
+      "parts": [
+        "body"
+      ],
+      "triangles": 79996
+    },
+    {
+      "id": "cs14",
+      "label": "Carnegie stage 14 (~31–35 days after conception)",
+      "from": 6,
+      "to": 6,
+      "source": "Virtual Human Embryo / Carnegie Collection, via NIH 3D (3DPX-016954)",
+      "url": "https://3d.nih.gov/entries/16954",
+      "license": "CC BY 4.0",
+      "rotation": [0, 0, 180],
+      "anchors": {
+        "heart": [0.009, 0.208, 0.253],
+        "limbs": [0.28, 0.041, 0.343]
+      },
+      "file": "cs14.glb",
+      "parts": [
+        "body"
+      ],
+      "triangles": 79998
+    },
+    {
+      "id": "cs16",
+      "label": "Carnegie stage 16 (~37–42 days after conception)",
+      "from": 7,
+      "to": 7,
+      "source": "Virtual Human Embryo / Carnegie Collection, via NIH 3D (3DPX-016953)",
+      "url": "https://3d.nih.gov/entries/16953",
+      "license": "CC BY 4.0",
+      "rotation": [0, 0, 180],
+      "anchors": {
+        "heart": [0.042, -0.004, 0.234],
+        "limbs": [0.363, 0.008, 0.366]
+      },
+      "file": "cs16.glb",
+      "parts": [
+        "body"
+      ],
+      "triangles": 80000
+    },
+    {
+      "id": "cs18",
+      "label": "Carnegie stage 18 (~44–48 days after conception)",
+      "from": 8,
+      "to": 8,
+      "source": "Virtual Human Embryo / Carnegie Collection, via NIH 3D (3DPX-016952)",
+      "url": "https://3d.nih.gov/entries/16952",
+      "license": "CC BY 4.0",
+      "rotation": [0, 0, 180],
+      "anchors": {
+        "brain": [0.076, 0.585, 0.288],
+        "eyes": [0.009, 0.124, 0.298],
+        "hands": [0.112, -0.081, 0.331]
+      },
+      "file": "cs18.glb",
+      "parts": [
+        "body"
+      ],
+      "triangles": 47982
+    },
+    {
+      "id": "cs20",
+      "label": "Carnegie stage 20 (~51–53 days after conception)",
+      "from": 9,
+      "to": 9,
+      "source": "Virtual Human Embryo / Carnegie Collection, via NIH 3D (3DPX-016951)",
+      "url": "https://3d.nih.gov/entries/16951",
+      "license": "CC BY 4.0",
+      "rotation": [0, 0, 180],
+      "anchors": {
+        "brain": [-0.091, 0.576, 0.379],
+        "eyes": [-0.101, 0.183, 0.291],
+        "hands": [-0.182, -0.006, 0.276]
+      },
+      "file": "cs20.glb",
+      "parts": [
+        "body"
+      ],
+      "triangles": 80000
+    },
+    {
+      "id": "cs23",
+      "label": "Carnegie stage 23 (~56–60 days after conception)",
+      "from": 10,
+      "to": 10,
+      "source": "Virtual Human Embryo / Carnegie Collection, via NIH 3D (3DPX-016950)",
+      "url": "https://3d.nih.gov/entries/16950",
+      "license": "CC BY 4.0",
+      "rotation": [0, 0, 180],
+      "anchors": {
+        "brain": [0.017, 0.705, 0.357],
+        "eyes": [-0.081, 0.275, 0.216],
+        "hands": [-0.143, 0.025, 0.091]
+      },
+      "file": "cs23.glb",
+      "parts": [
+        "body"
+      ],
+      "triangles": 30698
+    }
+  ]
+}

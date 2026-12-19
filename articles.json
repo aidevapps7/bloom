@@ -1,0 +1,6 @@
+[
+ {"title":"Pregnancy week by week","url":"https://www.nhs.uk/pregnancy/","source":"NHS","region":"UK","summary":"Official guidance on healthy pregnancy, scans, tests and common concerns.","weekMin":4,"weekMax":40},
+ {"title":"Pregnancy resources and guidance for patients","url":"https://www.acog.org/womens-health/pregnancy","source":"ACOG","region":"US","summary":"Patient education from the American College of Obstetricians and Gynecologists.","weekMin":4,"weekMax":40},
+ {"title":"Pregnancy, birth and baby","url":"https://www.pregnancybirthbaby.org.au/","source":"Healthdirect","region":"Australia","summary":"Government-backed information on each stage of pregnancy.","weekMin":4,"weekMax":40},
+ {"title":"MedlinePlus: Pregnancy","url":"https://medlineplus.gov/pregnancy.html","source":"NIH MedlinePlus","region":"US","summary":"Reviewed health topics on pregnancy care, nutrition and complications.","weekMin":4,"weekMax":40}
+]
